@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TECNO SOLUTIONS - Mantenimiento y Soporte Técnico</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#2b5ea8",
+                    "on-surface": "#191c1e",
+                    "surface-dim": "#d8dadc",
+                    "surface-container-high": "#e6e8ea",
+                    "primary-fixed": "#d7e3ff",
+                    "background": "#f7f9fb",
+                    "on-secondary-container": "#00546c",
+                    "on-primary-fixed-variant": "#00458e",
+                    "on-surface-variant": "#424751",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#aac7ff",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#00458e",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#2d3133",
+                    "tertiary-fixed": "#d3e4fe",
+                    "on-tertiary-fixed-variant": "#38485d",
+                    "surface": "#f7f9fb",
+                    "secondary-fixed": "#bde9ff",
+                    "primary-fixed-dim": "#aac7ff",
+                    "tertiary-container": "#38485d",
+                    "surface-bright": "#f7f9fb",
+                    "outline-variant": "#c3c6d3",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#3fccfe",
+                    "on-background": "#191c1e",
+                    "on-tertiary-fixed": "#0b1c30",
+                    "on-secondary-fixed-variant": "#004d64",
+                    "on-primary-fixed": "#001b3e",
+                    "secondary-fixed-dim": "#67d3ff",
+                    "on-tertiary-container": "#a6b6d0",
+                    "surface-variant": "#e0e3e5",
+                    "surface-container-highest": "#e0e3e5",
+                    "tertiary": "#223146",
+                    "inverse-on-surface": "#eff1f3",
+                    "surface-container": "#eceef0",
+                    "on-secondary-fixed": "#001f2a",
+                    "surface-container-low": "#f2f4f6",
+                    "tertiary-fixed-dim": "#b7c8e1",
+                    "primary": "#002f65",
+                    "outline": "#737782",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#006684",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#8db5ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "sm": "12px",
+                    "md": "24px",
+                    "container-max": "1280px",
+                    "xs": "4px",
+                    "xl": "80px",
+                    "lg": "48px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "h3": ["Montserrat"],
+                    "body-lg": ["Open Sans"],
+                    "h1": ["Montserrat"],
+                    "caption": ["Open Sans"],
+                    "body-md": ["Open Sans"],
+                    "label-bold": ["Open Sans"],
+                    "h2": ["Montserrat"]
+            },
+            "fontSize": {
+                    "h3": ["24px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "h2": ["36px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tech-pattern {
+            background-image: radial-gradient(#00458e 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            opacity: 0.05;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-20">
+<div class="flex items-center gap-sm">
+<img alt="Logo de TECNO SOLUTIONS" class="h-16 w-16 rounded-full object-contain" src="logo-header.png"/>
+<span class="font-h3 text-h3 font-bold text-primary">TECNO SOLUTIONS</span>
+</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant/80 hover:text-secondary transition-colors duration-200 font-label-bold" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant/80 hover:text-secondary transition-colors duration-200 font-label-bold" href="#identidad">Identidad</a>
+<a class="text-on-surface-variant/80 hover:text-secondary transition-colors duration-200 font-label-bold" href="#diferenciadores">Por qué elegirnos</a>
+<a class="px-md py-sm bg-primary text-on-primary font-label-bold rounded-lg hover:scale-95 active:opacity-80 transition-transform" href="#contacto">Contactar</a>
+</nav>
+<button class="md:hidden material-symbols-outlined text-primary">menu</button>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-surface py-xl">
+<div class="tech-pattern absolute inset-0 z-0"></div>
+<div class="max-w-container-max mx-auto px-gutter grid lg:grid-cols-2 gap-lg items-center relative z-10">
+<div class="space-y-md">
+<h1 class="font-h1 text-h1 text-primary leading-tight">Soluciones Técnicas con Precisión</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Mantenimiento preventivo y correctivo de equipos de cómputo con los más altos estándares de calidad y eficiencia operativa.
+                    </p>
+</div>
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-xl blur opacity-20 group-hover:opacity-30 transition duration-1000"></div>
+<img alt="Mantenimiento Técnico Especializado" class="relative rounded-lg w-full aspect-video object-cover shadow-xl border border-outline-variant/30" data-alt="A high-tech workspace featuring a clean professional laboratory setting where a technician is meticulously inspecting computer hardware. The environment is bright and modern with soft blue and white lighting reflecting the corporate identity. Precision tools and electronic components are laid out on a minimalist workbench under a soft glow. The overall atmosphere conveys reliability, technical expertise, and operational efficiency." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDGakVZNf_R9FdkHU3Ze6iPmL2Hkr2F5pwfWZTO6EARXDcLQv0MYPpdBqASHbjqs4cY14uivBwSy5U1cpcNNxK-AmmZwkR4XvJUw9X5AId4_oS0B_CeNCR-gKstjT4SBf66fwFJMCyXcqoT1Byp71hX-pAW76K-eHOUCUf_Fp3Sddx4zYGeVhrO8XVEHg0GIyC6ZIUVBZOgjBkUgOiX8HZCYQtmbOzIyOaX3934FT9ORY9I348tJu5YEXdR_cYSc7K05gn3q-rN3Y"/>
+</div>
+</div>
+</section>
+<!-- Servicios Bento Grid -->
+<section class="py-xl bg-surface-container-low" id="servicios">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-lg">
+<h2 class="font-h2 text-h2 text-primary">Nuestros Servicios</h2>
+<div class="w-20 h-1 bg-secondary mx-auto mt-sm"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="md:col-span-2 bg-surface p-lg rounded-lg border border-outline-variant shadow-sm flex flex-col md:flex-row gap-md items-center group">
+<div class="flex-1 space-y-sm">
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">build</span>
+<h3 class="font-h3 text-h3 text-primary">Mantenimiento Preventivo</h3>
+<p class="text-on-surface-variant">Programación estratégica de limpiezas y revisiones para evitar fallas críticas antes de que ocurran.</p>
+</div>
+<div class="w-full md:w-1/2 aspect-video bg-surface-container-high rounded-lg overflow-hidden">
+<img alt="Preventivo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up shot of professional cleaning a motherboard with compressed air and specialized brushes in a clean corporate environment. The lighting is crisp and cool with blue undertones highlighting the precision of the maintenance task. The focus is sharp on the hardware details, illustrating a high level of technical care and problem prevention." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmSwFtgWIuoO4Al-wdEamlfgW3G7AwFkfp8cpgjQIlTDX9ynoz2G_5EbPNN8cd3osdo40uZZZcltvHh5_XSD7AdGnkQoWivST3BWmzOYqeoq8iKsV17WopEQM6vpl7gD3-zz4zYor2gaCHM2Chb8UbdfcuvcsAjouuqoS0RnN3HcuhZrRFUhmJfroLfWY3o17PNbiO8kXIeTfz4VMiH2h6N7lyfxFDx8502bxGgA8sHNlhZ-d6xZr0tudr6Q3Z3Cj_rC8aBqVXVho"/>
+</div>
+</div>
+<div class="bg-primary text-on-primary p-lg rounded-lg shadow-lg flex flex-col justify-between">
+<span class="material-symbols-outlined text-secondary-container text-4xl">settings_backup_restore</span>
+<div>
+<h3 class="font-h3 text-h3 mb-sm">Mantenimiento Correctivo</h3>
+<p class="opacity-90">Diagnóstico rápido y reparación efectiva de fallos de hardware y software con garantía total.</p>
+</div>
+</div>
+<div class="bg-surface p-lg rounded-lg border border-outline-variant shadow-sm flex flex-col gap-sm">
+<span class="material-symbols-outlined text-secondary text-4xl">support_agent</span>
+<h3 class="font-h3 text-h3 text-primary">Soporte Remoto</h3>
+<p class="text-on-surface-variant text-body-md">Asistencia inmediata para incidencias de software y configuración sin desplazamientos.</p>
+</div>
+<div class="md:col-span-2 bg-secondary-container/10 p-lg rounded-lg border border-secondary/20 shadow-sm flex flex-col md:flex-row-reverse gap-md items-center group">
+<div class="flex-1 space-y-sm">
+<span class="material-symbols-outlined text-primary text-4xl">speed</span>
+<h3 class="font-h3 text-h3 text-primary">Optimización de Hardware</h3>
+<p class="text-on-surface-variant">Mejora del rendimiento de sus sistemas actuales mediante actualizaciones estratégicas de componentes.</p>
+</div>
+<div class="w-full md:w-1/2 aspect-video bg-surface-container-high rounded-lg overflow-hidden">
+<img alt="Optimización" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Digital representation of high-speed data flow and hardware optimization concepts. Minimalist circuit lines in vibrant cyan glow against a deep navy background. The image represents peak performance and technological sophistication in a corporate context. Soft light effects and clean geometric structures symbolize efficient processing and modern system enhancement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO3ee4xoUTRZXk6gtaP9fTt-x0H1rQNOsz1VQlohtM4J3EoyllFP3dQUsnm-bVg7F90MNPq-5gLG6HZENjNQp2qFiPMu_w-K1BVhsfTfiuTQLzsFUwJ7PLWkV1F37l2cxopBbr6-kvKzdSP9QqactGwuQwmeG7ZnzXkRSxITQ5g0Cno93nDKE_gm4LqmRwahaafJbCaQD9gLyU5UTMnP2oTvrNmC5bIJj5Jg8hrOHwt8TwrLHRIuhpneg-C3kQMXEGsccHh0jQJ0o"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Identidad (Misión, Visión, Valores) -->
+<section class="py-xl" id="identidad">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid lg:grid-cols-2 gap-xl items-start">
+<div class="space-y-lg">
+<div class="p-lg bg-surface border border-outline-variant rounded-lg">
+<h3 class="font-h3 text-h3 text-primary flex items-center gap-xs mb-sm">
+<span class="material-symbols-outlined text-secondary">target</span> Misión
+                            </h3>
+<p class="text-on-surface-variant leading-relaxed">
+                                Optimizar el rendimiento y la vida útil de la tecnología de nuestros clientes mediante servicios de mantenimiento preventivo y correctivo de alta calidad, basados en la rapidez, la seguridad y la confianza.
+                            </p>
+</div>
+<div class="p-lg bg-surface border border-outline-variant rounded-lg">
+<h3 class="font-h3 text-h3 text-primary flex items-center gap-xs mb-sm">
+<span class="material-symbols-outlined text-secondary">visibility</span> Visión
+                            </h3>
+<p class="text-on-surface-variant leading-relaxed">
+                                Ser la empresa líder en soluciones de soporte técnico y mantenimiento informático, reconocida por nuestra innovación, integridad y por transformar la tecnología en un aliado estratégico para la productividad de nuestros clientes.
+                            </p>
+</div>
+</div>
+<div class="bg-primary p-lg rounded-lg text-on-primary">
+<h3 class="font-h3 text-h3 mb-lg flex items-center gap-xs border-b border-on-primary/20 pb-md">
+<span class="material-symbols-outlined text-secondary-container">diamond</span> Nuestros Valores
+                        </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<div class="flex items-start gap-xs">
+<span class="material-symbols-outlined text-secondary-container mt-1">verified</span>
+<div>
+<h4 class="font-label-bold text-label-bold">Integridad</h4>
+<p class="text-caption opacity-80">Transparencia absoluta en cada diagnóstico.</p>
+</div>
+</div>
+<div class="flex items-start gap-xs">
+<span class="material-symbols-outlined text-secondary-container mt-1">star</span>
+<div>
+<h4 class="font-label-bold text-label-bold">Excelencia</h4>
+<p class="text-caption opacity-80">Compromiso con la perfección técnica.</p>
+</div>
+</div>
+<div class="flex items-start gap-xs">
+<span class="material-symbols-outlined text-secondary-container mt-1">handshake</span>
+<div>
+<h4 class="font-label-bold text-label-bold">Compromiso</h4>
+<p class="text-caption opacity-80">Resultados orientados al cliente.</p>
+</div>
+</div>
+<div class="flex items-start gap-xs">
+<span class="material-symbols-outlined text-secondary-container mt-1">favorite</span>
+<div>
+<h4 class="font-label-bold text-label-bold">Empatía</h4>
+<p class="text-caption opacity-80">Entendemos sus necesidades urgentes.</p>
+</div>
+</div>
+<div class="flex items-start gap-xs">
+<span class="material-symbols-outlined text-secondary-container mt-1">shield</span>
+<div>
+<h4 class="font-label-bold text-label-bold">Responsabilidad</h4>
+<p class="text-caption opacity-80">Gestión ética de sus activos digitales.</p>
+</div>
+</div>
+<div class="flex items-start gap-xs">
+<span class="material-symbols-outlined text-secondary-container mt-1">lock</span>
+<div>
+<h4 class="font-label-bold text-label-bold">Confianza</h4>
+<p class="text-caption opacity-80">Relaciones sólidas a largo plazo.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Diferenciadores -->
+<section class="py-xl bg-tertiary text-on-tertiary" id="diferenciadores">
+<div class="max-w-container-max mx-auto px-gutter text-center">
+<h2 class="font-h2 text-h2 mb-xl">Por qué elegir TECNO SOLUTIONS</h2>
+<div class="grid md:grid-cols-3 gap-lg">
+<div class="space-y-sm p-md">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mx-auto mb-md">
+<span class="material-symbols-outlined text-on-primary-container text-3xl">bolt</span>
+</div>
+<h4 class="font-h3 text-h3">Eficiencia</h4>
+<p class="opacity-80">Tiempos de respuesta optimizados para minimizar el tiempo de inactividad de su negocio.</p>
+</div>
+<div class="space-y-sm p-md border-x border-on-tertiary/10">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mx-auto mb-md">
+<span class="material-symbols-outlined text-on-primary-container text-3xl">lightbulb</span>
+</div>
+<h4 class="font-h3 text-h3">Innovación</h4>
+<p class="opacity-80">Utilizamos las herramientas de diagnóstico más avanzadas del mercado actual.</p>
+</div>
+<div class="space-y-sm p-md">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mx-auto mb-md">
+<span class="material-symbols-outlined text-on-primary-container text-3xl">handshake</span>
+</div>
+<h4 class="font-h3 text-h3">Compromiso</h4>
+<p class="opacity-80">Nos involucramos en sus objetivos como si fueran propios, garantizando soluciones.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contacto -->
+<section class="py-xl bg-surface" id="contacto">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="max-w-2xl">
+<h2 class="font-h2 text-h2 text-primary mb-md">Contáctenos</h2>
+<p class="text-on-surface-variant mb-lg">Estamos listos para atender sus requerimientos técnicos con la urgencia que merecen.</p>
+<div class="space-y-md">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold">Ubicación</h4>
+<p class="text-body-md">1 ra Calle, 4 Av zona 3 Parramos, Chimaltenango</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold">Teléfono</h4>
+<p class="text-body-md">+502 3817 5120</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold">Email</h4>
+<p class="text-body-md">tecnosolutions@gmail.com</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-surface-container-lowest w-full py-xl border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 lg:flex lg:justify-between items-start gap-md">
+<div class="max-w-xs">
+<span class="font-h3 text-h2 font-bold text-primary">TECNO SOLUTIONS</span>
+<p class="font-body-md text-on-surface-variant/80 mt-sm">© 2024 TECNO SOLUTIONS. Soluciones técnicas con precisión y confianza.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-bold text-primary uppercase tracking-wider">Enlaces Rápidos</h4>
+<a class="text-on-surface-variant/80 hover:text-secondary-container transition-opacity underline underline-offset-4" href="#">Servicios</a>
+<a class="text-on-surface-variant/80 hover:text-secondary-container transition-opacity underline underline-offset-4" href="#">Diferenciadores</a>
+<a class="text-on-surface-variant/80 hover:text-secondary-container transition-opacity underline underline-offset-4" href="#">Misión y Visión</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-bold text-primary uppercase tracking-wider">Legal</h4>
+<a class="text-on-surface-variant/80 hover:text-secondary-container transition-opacity underline underline-offset-4" href="#">Privacidad</a>
+<a class="text-on-surface-variant/80 hover:text-secondary-container transition-opacity underline underline-offset-4" href="#">Términos y Condiciones</a>
+</div>
+<div class="flex flex-wrap gap-sm">
+<a aria-label="Facebook" class="px-md py-sm rounded-lg bg-primary text-on-primary flex items-center gap-xs hover:bg-secondary transition-colors font-label-bold" href="https://www.facebook.com/share/1DqivqZfoX/" title="Facebook">
+<i class="fa-brands fa-facebook-f text-lg"></i>
+<span>Facebook</span>
+</a>
+<a aria-label="WhatsApp" class="px-md py-sm rounded-lg bg-primary text-on-primary flex items-center gap-xs hover:bg-secondary transition-colors font-label-bold" href="https://wa.link/xdoozw" title="WhatsApp">
+<i class="fa-brands fa-whatsapp text-xl"></i>
+<span>WhatsApp</span>
+</a>
+<a aria-label="TikTok" class="px-md py-sm rounded-lg bg-primary text-on-primary flex items-center gap-xs hover:bg-secondary transition-colors font-label-bold" href="http://tiktok.com/@tecno_solutions" title="TikTok">
+<i class="fa-brands fa-tiktok text-lg"></i>
+<span>TikTok</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>
